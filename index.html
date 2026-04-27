@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="MABS TECH — Premium digital agency specializing in logo design, websites, web & mobile applications. We build your digital ideas with modern, cutting-edge solutions.">
+  <meta name="keywords" content="digital agency, web design, logo, mobile app, branding, MABS TECH">
+  <title>MABS TECH — We Build Your Digital Ideas</title>
+  <link rel="icon" type="image/png" href="assets/mabs.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <img src="assets/mabs.jpg" alt="MABS TECH" style="width:44px;height:44px;border-radius:10px">
+        <div class="brand-name">MABS<span>tech</span></div>
+      </div>
+      <div class="preloader-bar"></div>
+    </div>
+  </div>
+
+  <canvas id="particleCanvas"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">
+          <img src="assets/mabs.jpg" alt="MABS TECH" style="width:36px;height:36px;border-radius:8px">
+        </div>
+        <div class="brand-text">MABS<span>tech</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="#home">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#about">A propos</a>
+        <a href="#portfolio">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="#contact" class="nav-contact-btn" aria-label="Contact">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="mobile-close" id="mobileClose" aria-label="Close">✕</button>
+    <a href="#home">Accueil</a>
+    <a href="#services">Services</a>
+    <a href="#about">A propos</a>
+    <a href="#portfolio">Projets</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content reveal-left">
+        <h1>Nous concevons<br>vos <span class="highlight">idées</span>. Nous<br>développons<br>votre <span
+            class="highlight">succès</span>.</h1>
+        <p class="hero-sub">Logos, sites web, applications web et mobiles sur mesure.</p>
+        <a href="#services" class="btn btn-primary">Découvrir nos services <svg width="16" height="16"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg></a>
+      </div>
+      <div class="hero-visual reveal-right">
+        <img src="assets/lo.png" alt="MABS TECH" class="hero-logo-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS ========== -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stat-item reveal">
+        <div class="stat-number" data-count="150" data-suffix="+">0+</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-count="80" data-suffix="+">0+</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-count="5" data-suffix=" yrs">0 yrs</div>
+        <div class="stat-label">Experience</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-count="99" data-suffix="%">0%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ce que nous faisons</span>
+        <h2>Nos Services</h2>
+        <p>Des solutions digitales complètes pour propulser votre marque.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3>Création de logos</h3>
+          <p>Des logos distinctifs qui capturent l'essence de votre marque.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M9 21V9" />
+            </svg>
+          </div>
+          <h3>Flyers & Branding</h3>
+          <p>Eye-catching print materials and cohesive brand identity systems.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+            </svg>
+          </div>
+          <h3>Sites Web</h3>
+          <p>Sites rapides, responsifs et au design soigné qui convertissent.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+              <line x1="14" y1="4" x2="10" y2="20" />
+            </svg>
+          </div>
+          <h3>Applications Web</h3>
+          <p>Applications web puissantes avec des frameworks modernes et scalables.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+              <line x1="12" y1="18" x2="12.01" y2="18" />
+            </svg>
+          </div>
+          <h3>Applications Mobiles</h3>
+          <p>Apps mobiles natives et cross-platform avec une UX intuitive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Pourquoi nous</span>
+        <h2>Ce qui nous distingue</h2>
+        <p>Créativité, rapidité et excellence technique au service de vos résultats.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <h3>Design Moderne</h3>
+          <p>Interfaces pixel-perfect inspirées des dernières tendances.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </div>
+          <h3>Livraison Rapide</h3>
+          <p>Workflows agiles pour livrer votre projet dans les délais.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+            </svg>
+          </div>
+          <h3>Solutions Sur Mesure</h3>
+          <p>Développement personnalisé adapté à vos besoins uniques.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87" />
+              <path d="M16 3.13a4 4 0 010 7.75" />
+            </svg>
+          </div>
+          <h3>Support Client</h3>
+          <p>Accompagnement et maintenance bien après le lancement de votre projet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nos réalisations</span>
+        <h2>Projets</h2>
+        <p>Une sélection de projets qui illustrent notre expertise et notre vision créative.</p>
+      </div>
+      <div class="portfolio-filters reveal">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+      <div class="portfolio-grid">
+        <!-- 1. Identité Luxe Paris — Branding (image existante) -->
+        <div class="portfolio-item reveal" data-category="branding">
+          <img src="assets/portfolio_1.png" alt="Identité de marque luxe">
+          <div class="portfolio-overlay">
+            <h3>Identité Luxe Paris</h3>
+            <p>Branding · Logo · Papeterie</p>
+            <span class="portfolio-tag">Branding</span>
+          </div>
+        </div>
+        <!-- 2. Chrono Store — E-commerce Web (image existante) -->
+        <div class="portfolio-item reveal" data-category="web">
+          <img src="assets/portfolio_2.png" alt="Site e-commerce montres">
+          <div class="portfolio-overlay">
+            <h3>Chrono Store</h3>
+            <p>Site E-Commerce · UI/UX</p>
+            <span class="portfolio-tag">Web</span>
+          </div>
+        </div>
+        <!-- 3. FoodRush App — Mobile (image existante) -->
+        <div class="portfolio-item reveal" data-category="mobile">
+          <img src="assets/portfolio_3.png" alt="Application livraison">
+          <div class="portfolio-overlay">
+            <h3>FoodRush App</h3>
+            <p>App Mobile · iOS &amp; Android</p>
+            <span class="portfolio-tag">Mobile</span>
+          </div>
+        </div>
+        <!-- 4. DataViz Dashboard — Web App -->
+        <div class="portfolio-item reveal" data-category="web">
+          <img src="assets/dataviz.png" alt="Dashboard analytics DataViz">
+          <div class="portfolio-overlay">
+            <h3>DataViz Dashboard</h3>
+            <p>Application Web · SaaS</p>
+            <span class="portfolio-tag">Web App</span>
+          </div>
+        </div>
+        <!-- 5. Le Gourmet Branding -->
+        <div class="portfolio-item reveal" data-category="branding">
+          <img src="assets/gourmet.jpg" alt="Branding restaurant Le Gourmet">
+          <div class="portfolio-overlay">
+            <h3>Le Gourmet Branding</h3>
+            <p>Branding · Flyers · Print</p>
+            <span class="portfolio-tag">Branding</span>
+          </div>
+        </div>
+        <!-- 6. FinWallet App — Mobile Fintech -->
+        <div class="portfolio-item reveal" data-category="mobile">
+          <img src="assets/finapp.png" alt="Application fintech FinWallet">
+          <div class="portfolio-overlay">
+            <h3>FinWallet App</h3>
+            <p>Mobile · Fintech</p>
+            <span class="portfolio-tag">Mobile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Notre méthode</span>
+        <h2>Notre Processus</h2>
+        <p>Une approche structurée qui transforme votre vision en réalité.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-number">01</div>
+          <h3>Découverte</h3>
+          <p>Nous analysons vos objectifs, votre audience et votre vision.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">02</div>
+          <h3>Design</h3>
+          <p>Maquettes et visuels alignés sur votre identité de marque.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">03</div>
+          <h3>Développement</h3>
+          <p>Code propre et performant avec les technologies modernes.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">04</div>
+          <h3>Livraison</h3>
+          <p>Tests, lancement et support continu pour un succès durable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Témoignages</span>
+        <h2>Ce que disent nos clients</h2>
+        <p>Des entreprises nous font confiance pour créer des expériences digitales exceptionnelles.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"MABS TECH a complètement transformé notre marque. Le site web a dépassé toutes nos attentes —
+            moderne, rapide et magnifiquement conçu."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JD</div>
+            <div class="testimonial-info">
+              <h4>Jean Dupont</h4>
+              <p>CEO, TechVentures</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Professionnels, créatifs et incroyablement réactifs. Le lancement de notre app mobile a été un
+            énorme succès grâce à leur expertise."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SM</div>
+            <div class="testimonial-info">
+              <h4>Sarah Mbeki</h4>
+              <p>Founder, GreenPay</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Du logo à la plateforme web complète, MABS TECH a tout livré avec une qualité exceptionnelle. Je
+            recommande vivement."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div class="testimonial-info">
+              <h4>Alex Kamara</h4>
+              <p>Director, NovaMedia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Prêt à lancer votre projet ?</h2>
+        <p>Donnons vie à votre vision digitale. Contactez-nous et créons quelque chose d'exceptionnel ensemble.</p>
+        <a href="#contact" class="btn btn-primary">Nous contacter →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nous contacter</span>
+        <h2>Contact</h2>
+        <p>Un projet en tête ? Parlons-en.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info reveal-left">
+          <h3>Travaillons ensemble</h3>
+          <p>Contactez-nous et nous vous répondrons sous 24 heures. Nous avons hâte de découvrir votre projet.</p>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <strong>Email</strong><br>
+              <span style="color:var(--text-gray)">mabsdevfullstack@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <strong>Location</strong><br>
+              <span style="color:var(--text-gray)">Cameroon · Worldwide</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a6bff" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+              </svg>
+            </div>
+            <div>
+              <strong>Phone</strong><br>
+              <span style="color:var(--text-gray)">+237 682 372 339</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" placeholder="Jean Dupont" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" placeholder="jean@exemple.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" placeholder="Parlez-nous de votre projet..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer le message →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="logo-icon"><img src="assets/mabs.jpg" alt="MABS TECH"
+                style="width:36px;height:36px;border-radius:8px"></div>
+            <div class="brand-text">MABS<span>tech</span></div>
+          </a>
+          <p>Agence digitale premium créant des sites web, des marques et des applications modernes.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg></a>
+            <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg></a>
+            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Création de logos</a>
+          <a href="#services">Sites web</a>
+          <a href="#services">Applications web</a>
+          <a href="#services">Applications mobiles</a>
+        </div>
+        <div class="footer-col">
+          <h4>Entreprise</h4>
+          <a href="#home">À propos</a>
+          <a href="#portfolio">Projets</a>
+          <a href="#process">Processus</a>
+          <a href="#testimonials">Témoignages</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:mabsdevfullstack@gmail.com">mabsdevfullstack@gmail.com</a>
+          <a href="#contact">Demander un devis</a>
+          <a href="#">Support</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 MABS TECH. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tech Marquee -->
+  <div class="tech-marquee">
+    <div class="marquee-track">
+      <span class="marquee-item">HTML5</span>
+      <span class="marquee-item">CSS3</span>
+      <span class="marquee-item">JavaScript</span>
+      <span class="marquee-item">React</span>
+      <span class="marquee-item">Node.js</span>
+      <span class="marquee-item">Flutter</span>
+      <span class="marquee-item">Figma</span>
+      <span class="marquee-item">Firebase</span>
+      <span class="marquee-item">WordPress</span>
+      <span class="marquee-item">Adobe Suite</span>
+      <span class="marquee-item">HTML5</span>
+      <span class="marquee-item">CSS3</span>
+      <span class="marquee-item">JavaScript</span>
+      <span class="marquee-item">React</span>
+      <span class="marquee-item">Node.js</span>
+      <span class="marquee-item">Flutter</span>
+      <span class="marquee-item">Figma</span>
+      <span class="marquee-item">Firebase</span>
+      <span class="marquee-item">WordPress</span>
+      <span class="marquee-item">Adobe Suite</span>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"
+      stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
